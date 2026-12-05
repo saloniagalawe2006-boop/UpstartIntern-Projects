@@ -12,7 +12,6 @@ def find_longest_word(sentence):
             longest = word
     return longest
 
-
 def reverse_sentence(sentence):
     return sentence[::-1]
 
